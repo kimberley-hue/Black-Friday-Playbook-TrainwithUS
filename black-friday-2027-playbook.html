@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Friday 2027 playbook</title>
+<meta name="description" content="How Blended Athletics is getting Black Friday 2027 ready before the end of 2026, and how any gym team can use it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --midnight:#002233;
+  --current:#12425D;
+  --volt:#DEFF54;
+  --stone:#CCC9C4;
+  --chalk:#F5F5F0;
+  --white:#FFFFFF;
+  --ink-soft:#33505F;
+  --radius:12px;
+  --maxw:860px;
+  --font:'Archivo', system-ui, sans-serif;
+}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}*{transition:none !important;animation:none !important;}}
+body{font-family:var(--font);background:var(--chalk);color:var(--midnight);font-size:18px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;}
+h1,h2{font-weight:400;line-height:1.1;letter-spacing:-0.02em;}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);}
+h2{font-size:clamp(2rem,4.2vw,3rem);}
+h3{font-weight:500;font-size:1.25rem;line-height:1.3;}
+p{max-width:720px;}
+a{color:var(--current);}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+.skip{position:absolute;left:8px;top:-60px;background:var(--midnight);color:var(--chalk);padding:10px 16px;border-radius:6px;z-index:100;}
+.skip:focus{top:8px;}
+
+/* nav */
+.topnav{position:sticky;top:0;z-index:50;background:var(--midnight);color:var(--chalk);display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;padding:.75rem 1.5rem;}
+.topnav .name{font-weight:600;margin-right:auto;font-size:.95rem;}
+.topnav a{color:#B8C7CF;text-decoration:none;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;}
+.topnav a:hover{color:var(--chalk);}
+.topnav a.active{color:var(--volt);border-bottom-color:var(--volt);}
+
+section{padding:5rem 1.5rem;}
+.inner{max-width:var(--maxw);margin:0 auto;}
+.dark{background:var(--midnight);color:var(--chalk);}
+.dark p{color:#D4DEE3;}
+.mid{background:var(--current);color:var(--chalk);}
+.mid p{color:#E1EAEE;}
+.eyebrow{display:block;font-size:.9rem;font-weight:500;letter-spacing:.02em;color:var(--current);margin-bottom:.9rem;}
+.dark .eyebrow,.mid .eyebrow{color:var(--volt);}
+.lede{font-size:1.2rem;margin-top:1.1rem;color:var(--ink-soft);}
+.dark .lede,.mid .lede{color:#D4DEE3;}
+
+/* hero */
+.hero{padding:6rem 1.5rem 5rem;}
+.hero .tag{margin-top:1.5rem;font-size:1rem;color:#B8C7CF;}
+.btn{display:inline-block;background:var(--midnight);color:var(--chalk);border:none;border-radius:999px;padding:.85rem 1.6rem;font-family:var(--font);font-size:1rem;font-weight:500;cursor:pointer;text-decoration:none;}
+.btn:hover{background:var(--current);}
+.dark .btn,.mid .btn{background:var(--volt);color:var(--midnight);}
+.dark .btn:hover,.mid .btn:hover{background:#EAFF8C;}
+.btn.line{background:transparent;color:var(--midnight);border:1.5px solid var(--midnight);}
+.btn.line:hover{background:var(--midnight);color:var(--chalk);}
+.hero .btn{margin-top:2rem;}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;margin-top:2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:760px){.g3,.g2{grid-template-columns:1fr;}}
+.card{background:var(--white);border:1px solid var(--stone);border-radius:var(--radius);padding:1.5rem;}
+.card .big{font-size:2.2rem;font-weight:400;color:var(--current);line-height:1.1;margin-bottom:.5rem;}
+.card p{font-size:1rem;color:var(--ink-soft);margin-top:.4rem;}
+.dark .card{background:var(--current);border-color:#2B5C78;}
+.dark .card p{color:#D4DEE3;}
+.dark .card .big{color:var(--volt);}
+.note{margin-top:1.5rem;padding:1.1rem 1.3rem;border-left:4px solid var(--current);background:var(--white);border-radius:0 var(--radius) var(--radius) 0;font-size:1rem;max-width:720px;}
+.dark .note,.mid .note{background:rgba(255,255,255,.08);border-left-color:var(--volt);color:#E1EAEE;}
+
+/* mix bars */
+.mix{margin-top:1.75rem;display:flex;flex-direction:column;gap:.9rem;max-width:720px;}
+.mix .row{display:grid;grid-template-columns:150px 1fr 60px;gap:.9rem;align-items:center;font-size:1rem;}
+.mix .bar{height:14px;background:var(--stone);border-radius:7px;overflow:hidden;}
+.mix .bar span{display:block;height:100%;background:var(--current);border-radius:7px;}
+@media (max-width:560px){.mix .row{grid-template-columns:110px 1fr 48px;font-size:.92rem;}}
+
+
+/* growth chart */
+.chart{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:1.75rem;align-items:end;}
+@media (max-width:640px){.chart{grid-template-columns:repeat(2,1fr);}}
+.col{background:var(--white);border:1px solid var(--stone);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.5rem;}
+.col .yr{font-weight:500;color:var(--current);font-size:.95rem;}
+.col .barwrap{height:170px;display:flex;align-items:flex-end;}
+.col .bar{width:100%;background:var(--current);border-radius:8px 8px 0 0;}
+.col.latest .bar{background:var(--midnight);}
+.col .amt{font-size:1.8rem;line-height:1.1;}
+.col p{font-size:.95rem;color:var(--ink-soft);}
+/* timeline */
+.months{display:flex;flex-direction:column;gap:1rem;margin-top:2rem;}
+.month{background:var(--white);border:1px solid var(--stone);border-radius:var(--radius);padding:1.4rem 1.5rem;display:grid;grid-template-columns:150px 1fr;gap:1rem 1.5rem;}
+@media (max-width:640px){.month{grid-template-columns:1fr;}}
+.month h3{color:var(--current);}
+.month .when{font-size:.95rem;color:var(--ink-soft);margin-top:.2rem;}
+.month.now{border:2px solid var(--midnight);}
+.tasks{list-style:none;display:flex;flex-direction:column;gap:.55rem;}
+.tasks li{display:flex;gap:.7rem;align-items:flex-start;font-size:1rem;}
+.tasks input{margin-top:.35rem;width:18px;height:18px;accent-color:var(--current);flex-shrink:0;}
+.who{display:inline-block;font-size:.8rem;font-weight:500;background:#E4EDF1;color:var(--current);border-radius:999px;padding:.05rem .6rem;margin-left:.4rem;white-space:nowrap;}
+.print-row{margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center;}
+
+/* calculator */
+.calc{background:var(--white);border:1px solid var(--stone);border-radius:var(--radius);padding:1.75rem;margin-top:2rem;}
+.calc h3{margin-bottom:.25rem;}
+.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 1.5rem;margin-top:1.25rem;}
+@media (max-width:640px){.fields{grid-template-columns:1fr;}}
+.field label{display:block;font-size:.95rem;margin-bottom:.3rem;font-weight:500;}
+.field .hint{font-size:.85rem;color:var(--ink-soft);margin-top:.25rem;}
+.field input{width:100%;padding:.65rem .8rem;border:1.5px solid var(--stone);border-radius:8px;font-family:var(--font);font-size:1rem;background:var(--chalk);color:var(--midnight);}
+.field input:focus{outline:2px solid var(--current);border-color:var(--current);}
+table{width:100%;border-collapse:collapse;margin-top:1.5rem;font-size:1rem;}
+th,td{padding:.7rem .6rem;text-align:left;border-bottom:1px solid var(--stone);vertical-align:top;}
+th{font-weight:500;font-size:.9rem;color:var(--ink-soft);}
+td input{width:90px;padding:.45rem .5rem;border:1.5px solid var(--stone);border-radius:6px;font-family:var(--font);font-size:1rem;background:var(--chalk);}
+.flag{display:block;font-size:.85rem;font-weight:500;color:#8A2B00;margin-top:.2rem;}
+.total{margin-top:1.5rem;padding:1.25rem 1.5rem;background:var(--midnight);color:var(--chalk);border-radius:var(--radius);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:baseline;}
+.total strong{font-size:2rem;font-weight:400;color:var(--volt);}
+.calc-actions{margin-top:1rem;display:flex;gap:.75rem;flex-wrap:wrap;}
+.tablewrap{overflow-x:auto;}
+
+/* details */
+details{background:var(--white);border:1px solid var(--stone);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;}
+details summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:'+';font-size:1.4rem;line-height:1;color:var(--current);}
+details[open] summary::after{content:'\2013';}
+details p{margin-top:.75rem;font-size:1rem;color:var(--ink-soft);}
+.dark details{background:var(--current);border-color:#2B5C78;}
+.dark details p{color:#D4DEE3;}
+.dark details summary::after{color:var(--volt);}
+
+ol.steps{list-style:none;counter-reset:s;margin-top:2rem;display:flex;flex-direction:column;gap:1rem;}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:start;}
+ol.steps li::before{content:counter(s);font-size:1.8rem;color:var(--current);line-height:1.1;}
+ol.steps li h3{margin-bottom:.15rem;}
+ol.steps li p{font-size:1rem;color:var(--ink-soft);}
+
+.predict{display:flex;flex-direction:column;gap:1rem;margin-top:2rem;}
+.predict .item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.25rem 1.4rem;}
+.predict .item h3{color:var(--chalk);}
+.predict .item p{font-size:1rem;margin-top:.35rem;}
+.predict .do{color:var(--volt);font-weight:500;}
+
+/* cards inside the Deep Current section */
+.month{color:var(--midnight);}
+.mid .month p{color:var(--ink-soft);}
+footer{background:var(--midnight);color:#9FB2BC;padding:2.5rem 1.5rem;font-size:.95rem;text-align:center;}
+
+@media print{
+  .topnav,.print-row .btn,.calc-actions,.skip{display:none !important;}
+  section{padding:1.2rem 0;}
+  .dark,.mid{background:#fff !important;color:#000 !important;}
+  .dark p,.mid p{color:#000 !important;}
+  .month{break-inside:avoid;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="topnav" aria-label="Playbook sections">
+  <span class="name">Black Friday 2027 playbook</span>
+  <a href="#learned" data-nav>What we learned</a>
+  <a href="#plan" data-nav>The plan</a>
+  <a href="#numbers" data-nav>Your numbers</a>
+  <a href="#email" data-nav>Email ahead</a>
+  <a href="#community" data-nav>Community</a>
+</nav>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="dark hero" id="top">
+  <div class="inner">
+    <span class="eyebrow">A Blended Athletics playbook</span>
+    <h1>Black Friday 2027 starts now.</h1>
+    <p class="lede">We are getting next year's sale ready before the end of 2026, while what happened is still fresh. Here is the plan, in plain steps, for any gym team to take and use.</p>
+    <p class="lede">We built this so you can learn how we think about running our Black Friday promotion. Take the lessons here and shape them to fit your community. Remember, your client avatar is different from ours. This is what works for us at Blended. Build yours to work for you!</p>
+    <p class="tag" style="color:var(--volt);">Blended Athletics, Dartmouth, Nova Scotia.<br>From the gym owners behind Train With Us.</p>
+  </div>
+</section>
+
+<!-- WHAT WE LEARNED -->
+<section id="learned" data-section>
+  <div class="inner">
+    <span class="eyebrow">2026 in one minute</span>
+    <h2>What we learned from this year's sale.</h2>
+    <p class="lede">We hit our Black Friday goal. Our goal for 2027 is bigger, and here is what mattered most.</p>
+
+    <div class="grid g3">
+      <div class="card"><div class="big">$255,651</div><h3>Black Friday revenue</h3><p>Our goal was $243,000. We track revenue with sales tax included. Revenue is not profit.</p></div>
+      <div class="card"><div class="big">$366,542</div><h3>Total November revenue</h3><p>Our goal for 2027 is $400,000 in total November revenue. It will take hard work to get there.</p></div>
+      <div class="card"><div class="big">49 of 65</div><h3>Renewed their 1-Year</h3><p>It is far easier to ask someone to do it again than to ask them to do it for the first time.</p></div>
+    </div>
+
+
+    <h3 style="margin-top:3rem;">What sold in 2026: where the money came from</h3>
+    <p class="lede" style="font-size:1.05rem;">Share of Black Friday revenue before sales tax. We worked this out from units sold and sale prices, and it adds up to our reported revenue once tax is included.</p>
+    <div class="mix" role="list">
+      <div class="row" role="listitem"><span>1-Year Unlimited (83)</span><div class="bar"><span style="width:77%"></span></div><span>77%</span></div>
+      <div class="row" role="listitem"><span>52 class pass (39)</span><div class="bar"><span style="width:13%"></span></div><span>13%</span></div>
+      <div class="row" role="listitem"><span>10 + 4 pass (65)</span><div class="bar"><span style="width:6%"></span></div><span>6%</span></div>
+      <div class="row" role="listitem"><span>104 class pass (5)</span><div class="bar"><span style="width:3%"></span></div><span>3%</span></div>
+    </div>
+    <p class="note">The 10 + 4 pass sold out in 9 hours, but the 1-Year brought in most of the money. Know which offer your sale really depends on.</p>
+
+    <h3 style="margin-top:3rem;">Where we have come from</h3>
+    <p class="lede" style="font-size:1.05rem;">Four Black Fridays. Each year we added structure, not a bigger discount.</p>
+    <div class="chart">
+      <div class="col"><div class="yr">2023</div><div class="barwrap"><div class="bar" style="height:6%"></div></div><div class="amt">$14,000</div><p>Prove that the audience will buy.</p></div>
+      <div class="col"><div class="yr">2024</div><div class="barwrap"><div class="bar" style="height:43%"></div></div><div class="amt">$110,000</div><p>Build options for different levels of commitment.</p></div>
+      <div class="col"><div class="yr">2025</div><div class="barwrap"><div class="bar" style="height:85%"></div></div><div class="amt">$218,000</div><p>Scale came from systems, trust, timing and offer structure.</p></div>
+      <div class="col latest"><div class="yr">2026</div><div class="barwrap"><div class="bar" style="height:100%"></div></div><div class="amt">$255,651</div><p>Fewer moving parts. One launch moment, flexible limits, and the launch email doing the heavy lifting.</p></div>
+    </div>
+    <p style="margin-top:.9rem;font-size:.9rem;color:var(--ink-soft);">Black Friday revenue as we track it, with sales tax included.</p>
+    <p class="note">Our goal for 2027 is $400,000 in total November revenue. We will have to work hard to hit it, and that means learning from all four of these Black Fridays.</p>
+
+    <h3 style="margin-top:3rem;">Five lessons from four years of running this promotion</h3>
+    <ol class="steps">
+      <li><div><h3>The launch email does most of the selling.</h3><p>Our first email usually gets a 60 to 70% open rate, and it drops with every email after. Only about 20 sales came from the follow-ups.</p></div></li>
+      <li><div><h3>Open everything at once.</h3><p>In 2025 we did a slow drop. We put out one offer, then added another 5 days later, and over two weeks we eventually had every promotion out for purchase. In 2026 we dropped them all at once. The 10 + 4 pass sold out in 9 hours, which pushed sales of the 52 pass up. We shut the promotion down after 6 days because we had hit our targets.</p></div></li>
+      <li><div><h3>Your limits are targets. Revenue is the real target.</h3><p>When an offer sold faster than planned we raised the limit. When one was not selling, like our 104 pass, we pivoted.</p></div></li>
+      <li><div><h3>Give last year's buyers first dibs, in a private message.</h3><p>A week before launch, we reach out personally to everyone who bought the paid in full Black Friday the year before. We thank them for their loyalty, tell them how many spots exist, and ask if they want to renew before the sale opens. This is the email we sent in 2026. In 2027 the same message goes out as a direct message in Train With Us, with the 2027 prices.</p><blockquote style="margin:.8rem 0 0;padding:.9rem 1.1rem;border-left:4px solid var(--volt);background:rgba(18,66,93,.08);font-size:.95rem;line-height:1.6;"><p style="margin:0 0 .7rem;">Hi [First Name],</p><p style="margin:0 0 .7rem;">I wanted to reach out to you before we launch our Black Friday sale this year.</p><p style="margin:0 0 .7rem;">Since you bought our 1-Year Unlimited last year, I wanted to give you the first chance to grab one again before we open them up to everyone else on November 10th.</p><p style="margin:0 0 .7rem;">This year the 1-Year Unlimited is $2,088 +tax, which is the equivalent of $174/month. We're only selling 75 of them, and there are 65 of you from last year getting first access.</p><p style="margin:0 0 .7rem;">If you know you want to do it again, email me back and I'll set it up.</p><p style="margin:0 0 .7rem;">No rush to reply, I just wanted to make sure you had the chance to get one before we open the remaining spots up next week.</p><p style="margin:0;">Kimberley</p></blockquote></div></li>
+      <li><div><h3>Stop when the targets are hit.</h3><p>We closed the sale on Monday, November 16. We had a final-week sequence written and never needed it.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- THE PLAN -->
+<section class="mid" id="plan" data-section>
+  <div class="inner">
+    <span class="eyebrow">The plan</span>
+    <h2>From December to the launch.</h2>
+    <p class="lede">One year, month by month. Tick things off as you go, or print it for your team. Nothing you tick is saved.</p>
+
+    <div class="months">
+      <div class="month now">
+        <div><h3>December 2026</h3><p class="when">Right now, while it is fresh</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t1"><label for="t1">Write one page: what happened, what to keep, what to change <span class="who">Owner</span></label></li>
+          <li><input type="checkbox" id="t2"><label for="t2">Pull the numbers: units sold, revenue, goal against actual <span class="who">Manager</span></label></li>
+          <li><input type="checkbox" id="t3"><label for="t3">Set the 2027 goal. Ours is $400,000 in total November revenue <span class="who">Owner</span></label></li>
+          <li><input type="checkbox" id="t4"><label for="t4">Decide what changes. Most of our buyers were current members, so our offers will shift <span class="who">Owner + manager</span></label></li>
+          <li><input type="checkbox" id="t5"><label for="t5">Save the 2026 emails, lists and tracking sheet in one folder <span class="who">Manager</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>January to March</h3><p class="when">New rates start</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t6"><label for="t6">Put the new regular rates in place and update them everywhere <span class="who">Manager</span></label></li>
+          <li><input type="checkbox" id="t7"><label for="t7">Keep a running note of what members ask about offers and prices <span class="who">Front desk + coaches</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>April to July</h3><p class="when">Keep it warm</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t8"><label for="t8">Keep your lists clean: renewers, members, prospects, former members <span class="who">Manager</span></label></li>
+          <li><input type="checkbox" id="t9"><label for="t9">Keep sending useful emails all year, so November is not the first time they hear from you <span class="who">Email writer</span></label></li>
+          <li><input type="checkbox" id="t10"><label for="t10">Keep the community active (see the Train With Us section) <span class="who">Owner + coaches</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>August</h3><p class="when">Lock the plan</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t11"><label for="t11">Work out the cost to deliver and set your price floor <span class="who">Owner</span></label></li>
+          <li><input type="checkbox" id="t12"><label for="t12">Set offers, prices and limits using the numbers tool below <span class="who">Owner + manager</span></label></li>
+          <li><input type="checkbox" id="t28"><label for="t28">Put out a price sheet that includes our regular-priced 1-Year. New sign-ups see it as an option, but we never recommend it. We say: "I can't sell you that, knowing the Black Friday offer is only a few months away." <span class="who">Manager + front desk</span></label></li>
+          <li><input type="checkbox" id="t13"><label for="t13">Re-read the email predictions and update them <span class="who">Email writer</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>September</h3><p class="when">Build it</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t14"><label for="t14">Draft emails for each list <span class="who">Email writer</span></label></li>
+          <li><input type="checkbox" id="t15"><label for="t15">Set up online checkout for each pass <span class="who">Manager</span></label></li>
+          <li><input type="checkbox" id="t16"><label for="t16">Build the tracking sheet: who bought what, how many are left <span class="who">Manager</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>October</h3><p class="when">Rewrite and test</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t17"><label for="t17">Rewrite every email after leaving it alone for a couple of weeks <span class="who">Email writer</span></label></li>
+          <li><input type="checkbox" id="t18"><label for="t18">Send the price-increase email in late October. It doubles as your first teaser <span class="who">Owner</span></label></li>
+          <li><input type="checkbox" id="t19"><label for="t19">Test every checkout link yourself <span class="who">Front desk</span></label></li>
+          <li><input type="checkbox" id="t20"><label for="t20">Line up direct messages for last year's paid in full buyers, to send a week before launch <span class="who">Owner</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>November</h3><p class="when">Sale month</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t21"><label for="t21">Teaser 1 on the 1st, teaser 2 the day before launch <span class="who">Email writer</span></label></li>
+          <li><input type="checkbox" id="t22"><label for="t22">Launch every offer at once, early in the morning <span class="who">Everyone</span></label></li>
+          <li><input type="checkbox" id="t23"><label for="t23">Check sales daily. Raise what sells, pivot on what does not <span class="who">Owner + manager</span></label></li>
+          <li><input type="checkbox" id="t24"><label for="t24">Rewrite emails to match what has sold out <span class="who">Email writer</span></label></li>
+          <li><input type="checkbox" id="t25"><label for="t25">Close the sale when your targets are hit, and stop emailing <span class="who">Owner</span></label></li>
+        </ul>
+      </div>
+      <div class="month">
+        <div><h3>December 2027</h3><p class="when">Close the loop</p></div>
+        <ul class="tasks">
+          <li><input type="checkbox" id="t26"><label for="t26">Put the money into things members can see, and tell them <span class="who">Owner</span></label></li>
+          <li><input type="checkbox" id="t27"><label for="t27">Write the next one-page debrief <span class="who">Owner</span></label></li>
+        </ul>
+      </div>
+    </div>
+    <div class="print-row">
+      <button class="btn" type="button" id="printPlan">Print this plan</button>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR NUMBERS -->
+<section id="numbers" data-section>
+  <div class="inner">
+    <span class="eyebrow">Your numbers</span>
+    <h2>Price your offers and set your goal.</h2>
+    <p class="lede">Enter your own regular prices. The tool shows what your four offers could cost if you follow the same price shape we used in 2026. It is a starting point, not a rule.</p>
+
+    <div class="calc">
+      <h3>Your regular prices</h3>
+      <p style="font-size:.95rem;color:var(--ink-soft);margin-top:.3rem;">The starting numbers are Blended's 2027 regular rates. Nothing here is saved or sent anywhere.</p>
+      <div class="fields">
+        <div class="field"><label for="c-class">Regular price per class ($)</label><input type="number" id="c-class" value="23" min="0" step="0.01"><div class="hint">For us, a 10-class pass is $230, so $23 a class.</div></div>
+        <div class="field"><label for="c-month">Regular unlimited price per month ($)</label><input type="number" id="c-month" value="199" min="0" step="0.01"></div>
+        <div class="field"><label for="c-floor">Your cost to deliver one class spot ($, optional)</label><input type="number" id="c-floor" min="0" step="0.01" placeholder="Leave blank to skip"><div class="hint">Our floor is $9.45 for a 20-person class. We worked it out from our cost per hour divided by class size.</div></div>
+        <div class="field"><label for="c-tax">Sales tax (%)</label><input type="number" id="c-tax" value="0" min="0" step="0.1"><div class="hint">Enter 0 to track before tax. We track with tax included.</div></div>
+      </div>
+
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Offer</th><th>Suggested price</th><th>Per class</th><th>You save</th><th>How many will you release?</th></tr></thead>
+          <tbody>
+            <tr><td>10 + 4 pass<br><span style="font-size:.85rem;color:var(--ink-soft);">14 classes</span></td><td id="p1">$0</td><td id="pc1">$0</td><td id="s1">$0</td><td><input type="number" id="u1" min="0" value="0" aria-label="Units of the 10 + 4 pass"></td></tr>
+            <tr><td>52 class pass</td><td id="p2">$0</td><td id="pc2">$0</td><td id="s2">$0</td><td><input type="number" id="u2" min="0" value="0" aria-label="Units of the 52 class pass"></td></tr>
+            <tr><td>104 class pass</td><td id="p3">$0</td><td id="pc3">$0</td><td id="s3">$0</td><td><input type="number" id="u3" min="0" value="0" aria-label="Units of the 104 class pass"></td></tr>
+            <tr><td>1-Year Unlimited<br><span style="font-size:.85rem;color:var(--ink-soft);">12 months</span></td><td id="p4">$0</td><td id="pc4">Not applicable</td><td id="s4">$0</td><td><input type="number" id="u4" min="0" value="0" aria-label="Units of the 1-Year Unlimited"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="fields" style="margin-top:1.5rem;">
+        <div class="field"><label for="c-goal">Your Black Friday goal ($)</label><input type="number" id="c-goal" min="0" placeholder="Optional"></div>
+      </div>
+
+      <div class="total" aria-live="polite">
+        <span>Revenue if you sell all of those</span>
+        <strong id="t-rev">$0</strong>
+      </div>
+      <p id="goal-msg" style="margin-top:.9rem;font-size:1rem;"></p>
+
+      <div class="calc-actions">
+        <button class="btn line" type="button" id="fillBlended">Fill in Blended's 2026 numbers</button>
+        <button class="btn line" type="button" id="clearCalc">Clear the amounts</button>
+      </div>
+      <p class="note">Suggested prices use the same shape as our 2026 sale: the 10 + 4 pass at about 96% of a regular 10-class pass, the 52 pass at about 63% and the 104 pass at about 61% of the regular price per class, and the 1-Year at about 87% of twelve months. This is a planning tool, not accounting advice. Check every price against your own costs before you use it.</p>
+    </div>
+
+    <details>
+      <summary>Go deeper: how we use limits</summary>
+      <p>In 2026 we released 50 of the 10 + 4 pass, 25 of the 52 pass, 15 of the 104 pass and 75 of the 1-Year. We treated those as targets. We raised the limits on what sold and we sold more than planned of three offers: 65, 39 and 83. Only 5 of the 104 pass sold, so we stopped leaning on it.</p>
+    </details>
+  </div>
+</section>
+
+<!-- EMAIL AHEAD -->
+<section class="dark" id="email" data-section>
+  <div class="inner">
+    <span class="eyebrow">Email ahead</span>
+    <h2>Where we think email is heading.</h2>
+    <p class="lede">Email did most of the work in our 2026 sale, so we are thinking about how it may change over the next 11 months. These are our predictions, not facts. We will check them again in August.</p>
+
+    <div class="predict">
+      <div class="item"><h3>Inboxes will read your email for the customer.</h3><p>Summaries and sorting tools may decide what gets seen, so the subject line and first sentence have to carry the offer. Our bigger change is where we start the conversation.</p><p class="do">2026 was email. In 2027 we lean into our membership on Train With Us. A week before the launch we will message everyone who bought a paid in full Black Friday in the past directly there, thank them for their loyalty and give them first dibs on renewing. A direct message invites a reply, and a reply is worth more than a click.</p></div>
+      <div class="item"><h3>Open rates will tell us less.</h3><p>Email may be screened before it reaches a member or a prospect, and privacy features can count opens that no person made. We will not rely on opens alone.</p><p class="do">In 2027 we will use Train With Us to do some of this work more cleverly. We will post a teaser in Train With Us ahead of time, then on November 10 we will send the launch email and post a news item at the same time. Train With Us sends a push notification for every news post, so every member in the community is alerted, while an email may go unseen or unopened. We will still use email for former members who are no longer on the platform and for prospects who are not part of our community yet.</p></div>
+      <div class="item"><h3>Relevance will beat volume.</h3><p>Generic blasts are easy to ignore and easy to filter.</p><p class="do">What we will keep doing: separate lists, as we did with our four, and fewer, better messages.</p></div>
+      <div class="item"><h3>We will not depend on one inbox.</h3><p>Our processes are changing as integrations and more AI become part of how we work. Putting more lines in the water helps us find our way through that.</p><p class="do">What we will do: reach our best customers in more than one place, with email, text messages, conversations at the front desk, and our community.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community" data-section>
+  <div class="inner">
+    <span class="eyebrow">Train With Us</span>
+    <h2>How we plan to launch our 2027 promotion.</h2>
+    <p class="lede">Train With Us is a community platform for independent fitness businesses. It gives members, staff and events one dedicated place instead of scattered group chats. It works alongside your gym management software and does not replace it.</p>
+    <p class="note">This is our plan for 2027, so it is a plan and not a result. We will report back on how it went.</p>
+
+    <h3 style="margin-top:3rem;">How we plan to use Train With Us</h3>
+    <ol class="steps">
+      <li><div><h3>Keep the community warm all year.</h3><p>The Train With Us platform works when you and your staff use it. Making regular posts every week keeps your community engaged, so when launch day comes, they already have the habit of using the platform daily.</p></div></li>
+      <li><div><h3>Use the news post to launch the sale.</h3><p>A news post sends a notification to your whole community, so everyone knows the moment the sale goes live. We plan to post a teaser ahead of time, then post again on release day, early November, at the same time as the launch email. Email stays our way to reach former members and prospects who are not in the community yet.</p></div></li>
+      <li><div><h3>Reward loyalty a week early.</h3><p>A week before we launch, we will send a direct message in Train With Us to every current member who bought a paid in full Black Friday in past years. They get the first grab at the promo, and we thank them for staying with us.</p></div></li>
+      <li><div><h3>Get your staff involved.</h3><p>Your staff need to be part of it. Staff channels help coaches and the front desk know the offers and answer questions the same way.</p></div></li>
+      <li><div><h3>Help new people find their people.</h3><p>Member profiles and the people directory help anyone who joins in November meet others early. Every new member, regardless of what they purchase, gets a complimentary InBody scan and is added to Train With Us.</p></div></li>
+    </ol>
+    <p style="margin-top:2.5rem;font-size:1.25rem;font-weight:500;">Are you a gym owner who is not in the Train With Us community yet?</p>
+    <div class="print-row" style="margin-top:.8rem;">
+      <a class="btn" href="https://trainwithus.app" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+    <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-soft);">Train With Us was built by gym owners and started at Blended Athletics.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Blended Athletics, 580 Wright Ave, Unit 101, Dartmouth, Nova Scotia. Train With Us.
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* nav highlight */
+  var links=document.querySelectorAll('[data-nav]');
+  var secs=document.querySelectorAll('section[data-section]');
+  if('IntersectionObserver' in window){
+    var spy=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});
+        }
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    secs.forEach(function(s){spy.observe(s);});
+  }
+
+  /* calculator: Blended's 2026 price shape */
+  var R10=220/(10*23), R52=754/(52*23), R104=1449/(104*23), R1Y=2088/(12*199);
+  function $(id){return document.getElementById(id);}
+  function money(n){
+    if(!isFinite(n)) return '$0';
+    return '$'+Math.round(n).toLocaleString('en-US');
+  }
+  function money2(n){
+    if(!isFinite(n)) return '$0.00';
+    return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  }
+  function calc(){
+    var cls=parseFloat($('c-class').value)||0;
+    var mon=parseFloat($('c-month').value)||0;
+    var floor=parseFloat($('c-floor').value);
+    var tax=(parseFloat($('c-tax').value)||0)/100;
+    var offers=[
+      {p:Math.round(10*cls*R10), n:14, reg:14*cls},
+      {p:Math.round(52*cls*R52), n:52, reg:52*cls},
+      {p:Math.round(104*cls*R104), n:104, reg:104*cls},
+      {p:Math.round(12*mon*R1Y), n:0, reg:12*mon}
+    ];
+    var total=0;
+    offers.forEach(function(o,i){
+      var k=i+1;
+      $('p'+k).textContent=money(o.p);
+      $('s'+k).textContent=money(Math.max(o.reg-o.p,0));
+      var u=parseFloat($('u'+k).value)||0;
+      total+=u*o.p;
+      if(o.n){
+        var per=o.p/o.n;
+        var cell=$('pc'+k);
+        cell.textContent=money2(per);
+        if(isFinite(floor) && !isNaN(floor) && per<floor){
+          var f=document.createElement('span'); f.className='flag'; f.textContent='Below your cost floor'; cell.appendChild(f);
+        }
+      }
+    });
+    total=total*(1+tax);
+    $('t-rev').textContent=money(total);
+    var goal=parseFloat($('c-goal').value);
+    var msg=$('goal-msg');
+    if(isFinite(goal) && goal>0){
+      var diff=total-goal;
+      msg.textContent=diff>=0 ? 'That is about '+money(diff)+' above your goal.' : 'That is about '+money(-diff)+' short of your goal. Adjust your limits or your offers.';
+    } else { msg.textContent=''; }
+  }
+  ['c-class','c-month','c-floor','c-tax','c-goal','u1','u2','u3','u4'].forEach(function(id){$(id).addEventListener('input',calc);});
+  $('fillBlended').addEventListener('click',function(){
+    $('c-class').value=23; $('c-month').value=199; $('c-tax').value=14;
+    $('u1').value=65; $('u2').value=39; $('u3').value=5; $('u4').value=83;
+    $('c-goal').value=243000; calc();
+  });
+  $('clearCalc').addEventListener('click',function(){
+    ['u1','u2','u3','u4'].forEach(function(id){$(id).value=0;}); $('c-goal').value=''; calc();
+  });
+  calc();
+
+  /* print plan */
+  $('printPlan').addEventListener('click',function(){window.print();});
+})();
+</script>
+</body>
+</html>
